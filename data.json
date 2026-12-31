@@ -1,0 +1,44 @@
+{
+  "title": "AU Business-Density Atlas by Postcode",
+  "snapshot_at": "2026-12-31T06:32:13+00:00",
+  "coverage": "No postcode business-count observations in the supplied files.",
+  "measure": "Business count by postcode; no population or area denominator supplied.",
+  "records": [],
+  "sources": [
+    {
+      "label": "nsw_business",
+      "url": "https://data.nsw.gov.au/data/api/3/action/package_search?q=business&rows=5",
+      "http_code": "200",
+      "bytes": 15054,
+      "sha256": "99b5c1453cb32dd7896c205661aa362f4f28db3b82be40d652ecc2b1257c2fae",
+      "usable": true,
+      "path": "data/nsw_business.bin",
+      "state": "NSW",
+      "name": "NSW Open Data",
+      "content_type": "Catalogue search response",
+      "assessment": "Catalogue metadata only; no postcode business-count observations supplied.",
+      "integrity": "verified"
+    },
+    {
+      "label": "vic_data",
+      "url": "https://data.vic.gov.au/",
+      "http_code": "200",
+      "bytes": 159376,
+      "sha256": "93aa66597e26f44ee2205a542ddccca13601a4e44220fcc44776c704fd7123e0",
+      "usable": true,
+      "path": "data/vic_data.bin",
+      "state": "VIC",
+      "name": "DataVic",
+      "content_type": "Government portal homepage",
+      "assessment": "Portal homepage only; no postcode business-count observations supplied.",
+      "integrity": "verified"
+    }
+  ],
+  "methodology": [
+    "Only the supplied local files are used. No live requests are made.",
+    "An HTTP 200 response confirms retrieval, not the presence of suitable statistical data.",
+    "A business count is a total. Density needs an area or population denominator; neither is supplied.",
+    "Comparable observations would need a reference period, business definition, postcode geography and licence. These are not established for any count in this snapshot.",
+    "Missing observations are shown as unavailable, never as zero businesses. No values are estimated."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "idea": "PL-20261231-29",
+  "title": "AU Business-Density Atlas by Postcode",
+  "batch_idea": "3",
+  "fetched_at": "2026-12-31T06:32:13+00:00",
+  "fetcher": "loop-host",
+  "sources": [
+    {
+      "label": "nsw_business",
+      "url": "https://data.nsw.gov.au/data/api/3/action/package_search?q=business&rows=5",
+      "http_code": "200",
+      "bytes": 15054,
+      "sha256": "99b5c1453cb32dd7896c205661aa362f4f28db3b82be40d652ecc2b1257c2fae",
+      "usable": true,
+      "path": "/home/dane/ax4-loop-builds/PL-20261231-29/data/nsw_business.bin",
+      "stored_bytes": 15054
+    },
+    {
+      "label": "vic_data",
+      "url": "https://data.vic.gov.au/",
+      "http_code": "200",
+      "bytes": 159376,
+      "sha256": "93aa66597e26f44ee2205a542ddccca13601a4e44220fcc44776c704fd7123e0",
+      "usable": true,
+      "path": "/home/dane/ax4-loop-builds/PL-20261231-29/data/vic_data.bin",
+      "stored_bytes": 159376
+    }
+  ],
+  "usable_count": 2,
+  "total": 2
+}

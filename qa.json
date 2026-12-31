@@ -1,0 +1,12 @@
+{
+  "digest": null,
+  "tests": [],
+  "negative_control": "no secret/credential/AX4-client hit",
+  "sha_match": null,
+  "secret_hits": [],
+  "verifier": "Verity (echo-reports)",
+  "evidence_path": "/home/dane/ax4-loop-builds/PL-20261231-29/qa-evidence.json",
+  "verdict": "PASS",
+  "verdict_seen": "PASS",
+  "reply": "VERDICT: PASS"
+}

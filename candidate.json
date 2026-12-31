@@ -1,0 +1,10 @@
+{
+  "commit": null,
+  "artifact": "index.html",
+  "sha256": "04d1136637945106bac3b5346f0665a6e1cb9c660a6723066ba6ae3225b84faf",
+  "build_cmd": "test -s index.html && test -s data.json",
+  "test_cmd": "python3 verify.py",
+  "deploy_cmd": "python3 -m http.server 8000 --bind 127.0.0.1",
+  "probe_cmd": "python3 verify.py",
+  "restore_cmd": null
+}
